@@ -12,6 +12,18 @@ const resources = [
         }
     },
     {
+        id: 'aitela',
+        title: '埃特拉',
+        description: '小猫',
+        image: './icon/aitela_宣传.gif',
+        links: {
+            quark: 'https://pan.quark.cn/s/da255c1b3078',
+            lanzou: 'https://wwbny.lanzoue.com/b00l3ah2gb',
+            github: 'https://github.com/xiankuang/all-cursor-install/releases/download/pendant/aitela_main.exe',
+            bili: 'https://gf.bilibili.com/item/detail/1109997056',
+        }
+    },
+    {
         id: 'si',
         title: '祀',
         description: '小葱',
