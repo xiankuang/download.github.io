@@ -12,6 +12,18 @@ const resources = [
         }
     },
     {
+        id: 'paimengc',
+        title: '派蒙光标',
+        description: '备用食品',
+        image: './icon/派蒙光标_光标_宣传.gif',
+        links: {
+            quark: 'https://pan.quark.cn/s/c1a8e58e3017',
+            lanzou: 'https://wwbny.lanzoue.com/b00l3b3q1c',
+            github: 'https://github.com/xiankuang/all-cursor-install/releases/download/cursor/paimengc_main.exe',
+            bili: 'https://gf.bilibili.com/publish/1110016056',
+        }
+    },
+    {
         id: 'aitela',
         title: '埃特拉',
         description: '小猫',
