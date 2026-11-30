@@ -731,6 +731,99 @@ document.addEventListener('DOMContentLoaded', () => {
     // 每个键渲染成一个「下载」按钮，还去找 downloadicon/<键>.png 图标。
     // 所以 EXT_PACK_KEYS 在下载区里被跳过。
     // ========================================================================
+    const GITHUB_PLATFORMS = [['windows', 'Windows'], ['linux', 'Linux'], ['mac', 'macOS']];
+    const PROJECT_RELEASE_PATH = /^\/xiankuang\/all-cursor-install\/releases\/download\/([^/]+)\/([^/]+)$/;
+
+    function createDownloadLink(url, text, className) {
+        const link = document.createElement('a');
+        link.href = url;
+        link.className = className;
+        link.target = '_blank';
+        link.rel = 'noopener noreferrer';
+        link.textContent = text;
+        return link;
+    }
+
+    function githubPlatformLinks(windowsUrl) {
+        const links = { windows: windowsUrl };
+        const primary = new URL(windowsUrl);
+        if (primary.origin !== 'https://github.com') return links;
+        const release = PROJECT_RELEASE_PATH.exec(primary.pathname);
+        if (!release) return links;
+
+        const [, tag, filename] = release;
+        const assets = window.githubPlatformAssets?.[tag + '/' + decodeURIComponent(filename)];
+        if (!assets) return links;
+
+        for (const platform of ['linux', 'mac']) {
+            if (assets[platform]) {
+                links[platform] = new URL(encodeURIComponent(assets[platform]), new URL('.', primary)).href;
+            }
+        }
+        return links;
+    }
+
+    function createDownloadItem(type, rawUrl) {
+        let parsed;
+        try { parsed = new URL(rawUrl); } catch (_) { return null; }
+        if (parsed.protocol !== 'https:' && parsed.protocol !== 'http:') return null;
+        const isGithub = type === 'github';
+        const row = document.createElement(isGithub ? 'summary' : 'div');
+        row.className = 'download-item';
+
+        const icon = document.createElement('img');
+        icon.src = './downloadicon/' + encodeURIComponent(type) + '.png';
+        icon.alt = '';
+        icon.className = 'download-icon';
+        icon.loading = 'lazy';
+        icon.decoding = 'async';
+        icon.addEventListener('error', () => { icon.style.visibility = 'hidden'; });
+        const address = document.createElement('span');
+        address.className = 'download-link-text';
+        address.textContent = rawUrl;
+        row.append(icon, address);
+
+        if (!isGithub) {
+            row.append(createDownloadLink(parsed.href, '下载', 'download-btn'));
+            return row;
+        }
+
+        const disclosure = document.createElement('details');
+        disclosure.className = 'github-download';
+        row.setAttribute('aria-label', 'GitHub 下载，选择操作系统');
+        const trigger = document.createElement('span');
+        trigger.className = 'download-btn';
+        trigger.textContent = '下载';
+        row.append(trigger);
+
+        const menu = document.createElement('div');
+        menu.className = 'github-platform-list';
+        const links = githubPlatformLinks(parsed.href);
+        for (const [platform, label] of GITHUB_PLATFORMS) {
+            const url = links[platform];
+            if (url) {
+                menu.append(createDownloadLink(url, label, 'github-platform-option'));
+            } else {
+                const unavailable = document.createElement('span');
+                unavailable.className = 'github-platform-option';
+                unavailable.textContent = label;
+                unavailable.title = '暂无此系统的 GitHub 下载';
+                unavailable.setAttribute('aria-disabled', 'true');
+                unavailable.setAttribute('aria-label', label + ' 暂无下载');
+                menu.append(unavailable);
+            }
+        }
+        disclosure.append(row, menu);
+        disclosure.addEventListener('keydown', (event) => {
+            if (event.key === 'Escape' && disclosure.open) {
+                event.stopPropagation();
+                disclosure.open = false;
+                row.focus();
+            }
+        });
+        return disclosure;
+    }
+
     const EXT_PACK_KEYS = ['bili', 'kofi'];
     const EXT_PACK_ICON = { bili: './biblil.png', kofi: './ko-fi.png' };
 
@@ -925,46 +1018,13 @@ document.addEventListener('DOMContentLoaded', () => {
             // 扩展包推广区：只有这张卡写了 bili / kofi 才显示
             renderExtPack(item);
 
-            // 下载项 = links 里除了扩展包键（bili/kofi）之外的所有键。
-            // 不排除的话，kofi 会被当成一个下载源，还会去找不存在的
-            // downloadicon/kofi.png，弹窗里就多一个坏掉的「下载」按钮。
-            const downloadKeys = item.links && typeof item.links === 'object'
-                ? Object.keys(item.links).filter(k => EXT_PACK_KEYS.indexOf(k) < 0)
-                : [];
-
-            // 检查是否有下载链接
-            if (downloadKeys.length > 0) {
-                downloadArea.style.display = 'flex'; // 显示下载区域
-
-                // 遍历所有下载链接，生成下载项
-                downloadKeys.forEach((type) => {
-                    const url = item.links[type];
-                    const iconPath = `./downloadicon/${type}.png`;
-                    const displayName = '下载';
-
-                    // 创建下载项（新增链接文本）
-                    const downloadItem = document.createElement('div');
-                    downloadItem.className = 'download-item';
-                    downloadItem.innerHTML = `
-        <!-- 类型图标 -->
-        <img 
-            src="${iconPath}" 
-            alt="${type}图标" 
-            class="download-icon"
-            loading="lazy"
-            decoding="async"
-            onerror="this.style.visibility='hidden'"
-        >
-        
-        <!-- 新增：下载链接文本（过长显示省略号） -->
-        <span class="download-link-text">${url}</span>
-        
-        <!-- 下载按钮 -->
-        <a href="${url}" class="download-btn" target="_blank" rel="noopener noreferrer">${displayName}</a>
-    `;
-
-                    downloadArea.appendChild(downloadItem);
-                });
+            if (item.links && typeof item.links === 'object') {
+                for (const [type, url] of Object.entries(item.links)) {
+                    if (EXT_PACK_KEYS.includes(type)) continue;
+                    const download = createDownloadItem(type, url);
+                    if (download) downloadArea.append(download);
+                }
+                if (downloadArea.children.length) downloadArea.style.display = 'flex';
             }
 
             // 显示弹窗并禁止背景滚动
@@ -1110,24 +1170,6 @@ document.addEventListener('DOMContentLoaded', () => {
         hiddenCards.forEach((item) => {
             const card = document.createElement('div');
             const linkEntries = item.links && typeof item.links === 'object' ? Object.entries(item.links) : [];
-            const linksHtml = linkEntries.map(([type, url]) => {
-                const iconPath = `./downloadicon/${type}.png`;
-
-                return `
-                    <div class="download-item">
-                        <img
-                            src="${iconPath}"
-                            alt="${type}图标"
-                            class="download-icon"
-                            loading="lazy"
-                            decoding="async"
-                            onerror="this.style.visibility='hidden'"
-                        >
-                        <span class="download-link-text">${url}</span>
-                        <a href="${url}" class="download-btn" target="_blank" rel="noopener noreferrer">下载</a>
-                    </div>
-                `;
-            }).join('');
 
             card.className = 'hidden-card-item';
             card.innerHTML = `
@@ -1135,10 +1177,15 @@ document.addEventListener('DOMContentLoaded', () => {
                 <div class="hidden-card-content">
                     <h4 class="hidden-card-title">${item.title || '隐藏卡片'}</h4>
                     <p class="hidden-card-desc">${item.description || ''}</p>
-                    <div class="hidden-card-links">${linksHtml}</div>
+                    <div class="hidden-card-links"></div>
                 </div>
             `;
 
+            const links = card.querySelector('.hidden-card-links');
+            for (const [type, url] of linkEntries) {
+                const download = createDownloadItem(type, url);
+                if (download) links.append(download);
+            }
             hiddenCardGrid.appendChild(card);
         });
     };

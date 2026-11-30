@@ -115,6 +115,62 @@
     border-top: 9px solid #fff;
 }
 
+/* GitHub 下载选择器随卡片弹窗一起滚动，窄屏下也能显示完整的三个系统。 */
+.github-download > summary {
+    list-style: none;
+    cursor: pointer;
+}
+
+.github-download > summary::-webkit-details-marker {
+    display: none;
+}
+
+.github-download > summary:focus-visible,
+.github-platform-option:focus-visible {
+    outline: 2px solid #2a56c6;
+    outline-offset: 2px;
+}
+
+.github-download[open] > summary {
+    border-bottom-right-radius: 0;
+    border-bottom-left-radius: 0;
+}
+
+.github-download[open] .download-btn {
+    background-color: #2a56c6;
+}
+
+.github-platform-list {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 6px;
+    padding: 8px;
+    border: 2px solid #e0e0e0;
+    border-top: 0;
+    border-radius: 0 0 8px 8px;
+    background-color: #fafbfc;
+}
+
+.github-platform-option {
+    display: block;
+    padding: 8px 3px;
+    border-radius: 5px;
+    color: #224ea0;
+    text-align: center;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+a.github-platform-option:hover {
+    background-color: #e5eeff;
+}
+
+.github-platform-option[aria-disabled="true"] {
+    color: #666;
+}
+
 /* ============================================================================
    扩展包推广区（弹窗下方）
    和上面的 .download-item 保持同一套视觉语言：浅灰底 + 圆角 + 细边框。
