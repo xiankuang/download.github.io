@@ -21,6 +21,7 @@ const resources = [
             lanzou: 'https://wwbny.lanzoue.com/b00l3b3q1c',
             github: 'https://github.com/xiankuang/all-cursor-install/releases/download/cursor/paimengc_main.exe',
             bili: 'https://gf.bilibili.com/publish/1110016056',
+            kofi: 'https://ko-fi.com/s/12bc7e4a58',
         }
     },
     {
