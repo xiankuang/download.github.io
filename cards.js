@@ -12,6 +12,19 @@ const resources = [
         }
     },
     {
+        id: 'yatuoli',
+        title: '亚托莉光标',
+        description: 'ATRI',
+        image: './icon/亚托莉光标_宣传.gif',
+        links: {
+            quark: 'https://pan.quark.cn/s/051cc877cbe9',
+            lanzou: 'https://wwbny.lanzoue.com/b00l3bezwd',
+            github: 'https://github.com/xiankuang/all-cursor-install/releases/download/cursor/yatuoli_main.exe',
+            bili: 'https://gf.bilibili.com/publish/1110026056',
+            kofi: 'https://ko-fi.com/s/132dc9a8be',
+        }
+    },
+    {
         id: 'paimengc',
         title: '派蒙光标',
         description: '备用食品',
