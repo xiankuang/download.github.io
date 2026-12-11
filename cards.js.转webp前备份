@@ -7,9 +7,58 @@ const resources = [
         image: './icon/scm宣传.webp',
         links: {
             quark: 'https://pan.quark.cn/s/2b1a0dbb34e9',
-            baidu: 'https://pan.baidu.com/s/1JJs5Jnr3lEtm0SerPfbiFA?pwd=xkxk',
             lanzou: 'https://wwpy.lanzoue.com/b00l1y0s2d',
             steam: 'https://store.steampowered.com/app/3254220/Simple_Cursor_Maker/',
+        }
+    },
+    {
+        id: 'yatuoli',
+        title: '亚托莉光标',
+        description: 'ATRI',
+        image: './icon/亚托莉光标_宣传.gif',
+        links: {
+            quark: 'https://pan.quark.cn/s/051cc877cbe9',
+            lanzou: 'https://wwbny.lanzoue.com/b00l3bezwd',
+            github: 'https://github.com/xiankuang/all-cursor-install/releases/download/cursor/yatuoli_main.exe',
+            bili: 'https://gf.bilibili.com/publish/1110026056',
+            kofi: 'https://ko-fi.com/s/132dc9a8be',
+        }
+    },
+    {
+        id: 'paimengc',
+        title: '派蒙光标',
+        description: '备用食品',
+        image: './icon/派蒙光标_光标_宣传.gif',
+        links: {
+            quark: 'https://pan.quark.cn/s/c1a8e58e3017',
+            lanzou: 'https://wwbny.lanzoue.com/b00l3b3q1c',
+            github: 'https://github.com/xiankuang/all-cursor-install/releases/download/cursor/paimengc_main.exe',
+            bili: 'https://gf.bilibili.com/publish/1110016056',
+            kofi: 'https://ko-fi.com/s/12bc7e4a58',
+        }
+    },
+    {
+        id: 'aitela',
+        title: '埃特拉',
+        description: '小猫',
+        image: './icon/aitela_宣传.gif',
+        links: {
+            quark: 'https://pan.quark.cn/s/da255c1b3078',
+            lanzou: 'https://wwbny.lanzoue.com/b00l3ah2gb',
+            github: 'https://github.com/xiankuang/all-cursor-install/releases/download/pendant/aitela_main.exe',
+            bili: 'https://gf.bilibili.com/item/detail/1109997056',
+        }
+    },
+    {
+        id: 'si',
+        title: '祀',
+        description: '小葱',
+        image: './icon/祀_挂件_宣传.gif',
+        links: {
+            quark: 'https://pan.quark.cn/s/bd320429f44a',
+            lanzou: 'https://wwbny.lanzoue.com/b00l39v35e',
+            github: 'https://github.com/xiankuang/all-cursor-install/releases/download/pendant/si_main.exe',
+            bili: 'https://gf.bilibili.com/item/detail/1109983056',
         }
     },
     {
@@ -20,14 +69,14 @@ const resources = [
         links: {
             quark: 'https://pan.quark.cn/s/11c9ff0630c7',
             lanzou: 'https://wwbny.lanzoue.com/b00l31hzih密码:6h9h',
-            github: 'https://github.com/xiankuang/all-cursor-install/releases/download/pendant/%E5%A4%A7%E8%82%A5%E9%B1%BC%E6%8C%82%E4%BB%B6%E9%87%8D%E7%BD%AE_%E6%8C%82%E4%BB%B6.exe',
+            github: 'https://github.com/xiankuang/all-cursor-install/releases/download/pendant/dafeiyu_main_2.exe',
         }
     },
     {
         id: 'aluona',
         title: '阿罗娜挂件',
         description: '可爱镍',
-        image: './icon/aluona_宣传.gif',
+        image: './icon/aluona_宣传.webp',
         links: {
             quark: 'https://pan.quark.cn/s/ef5ab354f198',
             lanzou: 'https://wwbny.lanzoue.com/b00l37s1vi',
@@ -39,11 +88,11 @@ const resources = [
         id: '派蒙挂件',
         title: '派蒙挂件',
         description: '可爱镍',
-        image: './icon/派蒙挂件_宣传.gif',
+        image: './icon/派蒙挂件_宣传.webp',
         links: {
             quark: 'https://pan.quark.cn/s/6f15c837415c',
             lanzou: 'https://wwbny.lanzoue.com/b00l37rauf',
-            github: 'https://github.com/xiankuang/all-cursor-install/releases/download/pendant/%E6%B4%BE%E8%92%99%E6%8C%82%E4%BB%B6_main.exe',
+            github: 'https://github.com/xiankuang/all-cursor-install/releases/download/pendant/paimon_main.exe',
             bili: 'https://gf.bilibili.com/item/detail/1109953056',
         }
     },
@@ -51,7 +100,7 @@ const resources = [
         id: 'zhao',
         title: '小照光标',
         description: '可爱捏',
-        image: './icon/zhao_宣传.gif',
+        image: './icon/zhao_宣传.webp',
         cursor: './cursor/zhao_cursor.gif',
         links: {
             quark: 'https://pan.quark.cn/s/b06abd78e6ae',
@@ -64,7 +113,7 @@ const resources = [
         id: 'tfls',
         title: '提弗洛斯挂件',
         description: '可爱镍',
-        image: './icon/tfls_宣传.gif',
+        image: './icon/tfls_宣传.webp',
         links: {
             quark: 'https://pan.quark.cn/s/d4926f907972',
             lanzou: 'https://wwbny.lanzoue.com/b00l32nc8b',
@@ -87,7 +136,7 @@ const resources = [
         id: 'jiuhu',
         title: '酒狐光标',
         description: '车万女仆',
-        image: './icon/jiuhu_宣传.gif',
+        image: './icon/jiuhu_宣传.webp',
         cursor: './cursor/jiuhu_cursor.gif',
         links: {
             quark: 'https://pan.quark.cn/s/46ae40a7376f',
@@ -99,7 +148,7 @@ const resources = [
         id: 'xiaohongmao',
         title: '小红帽',
         description: 'awa',
-        image: './icon/xiaohongmao_宣传.gif',
+        image: './icon/xiaohongmao_宣传.webp',
         links: {
             quark: 'https://pan.quark.cn/s/42085299dac7',
             lanzou: 'https://wwbny.lanzoue.com/b00l32nc5i',
@@ -299,7 +348,6 @@ const resources = [
         cursor: './cursor/tachibana_cursor.gif',
         links: {
             quark: 'https://pan.quark.cn/s/2a86f97f589f',
-            baidu: 'https://pan.baidu.com/s/1r_7rXwv9HvUBUrxUFgAawA?pwd=xkxk',
             lanzou: 'https://wwpy.lanzoue.com/b00l2cuqfi',
             github: 'https://github.com/xiankuang/all-cursor-install/releases/download/cursor/tachibana_main.exe',
         }
@@ -312,7 +360,6 @@ const resources = [
         cursor: './cursor/katixiya_cursor.gif',
         links: {
             quark: 'https://pan.quark.cn/s/c2812e04fa37',
-            baidu: 'https://pan.baidu.com/s/1r_7rXwv9HvUBUrxUFgAawA?pwd=xkxk',
             lanzou: 'https://wwpy.lanzoue.com/b00l2cesnc',
             github: 'https://github.com/xiankuang/all-cursor-install/releases/download/cursor/katixiya_main.exe',
         }
@@ -326,7 +373,6 @@ const resources = [
         cursor: './cursor/flandre_cursor.gif',
         links: {
             quark: 'https://pan.quark.cn/s/e348395d7225',
-            baidu: 'https://pan.baidu.com/s/1PdahtFMN1wy36G4hzEt2NQ?pwd=xkxk',
             lanzou: 'https://wwpy.lanzoue.com/b00l2brbxc',
             github: 'https://github.com/xiankuang/all-cursor-install/releases/download/cursor/flandre_main.exe',
         }
@@ -339,7 +385,6 @@ const resources = [
         cursor: './cursor/saba_cursor.gif',
         links: {
             quark: 'https://pan.quark.cn/s/262c8cb07ec4',
-            baidu: 'https://pan.baidu.com/s/1yknDogS323V27TSaXW5P0Q?pwd=xkxk',
             lanzou: 'https://wwpy.lanzoue.com/b00l2ay8vi',
             github: 'https://github.com/xiankuang/all-cursor-install/releases/download/cursor/saba_saba.exe',
         }
@@ -352,7 +397,6 @@ const resources = [
         cursor: './cursor/satori_cursor.gif',
         links: {
             quark: 'https://pan.quark.cn/s/8411f55ad57b',
-            baidu: 'https://pan.baidu.com/s/1ytrYdeBeyQo1dcoYwWG_LA?pwd=xkxk',
             lanzou: 'https://wwpy.lanzoue.com/b00l29ycqb',
             github: 'https://github.com/xiankuang/all-cursor-install/releases/download/cursor/satori_main.exe',
         }
@@ -365,7 +409,6 @@ const resources = [
         cursor: './cursor/marisa_cursor.gif',
         links: {
             quark: 'https://pan.quark.cn/s/64d83bc83d49',
-            baidu: 'https://pan.baidu.com/s/1xBc9uvzEWn5BDM8UB9SXiA?pwd=xkxk',
             lanzou: 'https://wwpy.lanzoue.com/b00l28zqkj',
             github: 'https://github.com/xiankuang/all-cursor-install/releases/download/cursor/marisa_main.exe',
         }
@@ -378,7 +421,6 @@ const resources = [
         cursor: './cursor/frieren_cursor.gif',
         links: {
             quark: 'https://pan.quark.cn/s/2ade2b99f8d8',
-            baidu: 'https://pan.baidu.com/s/1YaP7LMT-9vvU0v6qGLlJNw?pwd=xkxk',
             lanzou: 'https://wwpy.lanzoue.com/b00l26ef7c',
             github: 'https://github.com/xiankuang/all-cursor-install/releases/download/cursor/frieren_main.exe',
         }
@@ -391,7 +433,6 @@ const resources = [
         cursor: './cursor/teto_cursor.gif',
         links: {
             quark: 'https://pan.quark.cn/s/85d7a87b873f',
-            baidu: 'https://pan.baidu.com/s/15iriKVjJDUD1gDTGXddF8Q?pwd=xkxk',
             lanzou: 'https://wwpy.lanzoue.com/b00l23xxod',
             github: 'https://github.com/xiankuang/all-cursor-install/releases/download/cursor/teto_teto.exe',
         }
@@ -404,7 +445,6 @@ const resources = [
         cursor: './cursor/reimu_cursor.gif',
         links: {
             quark: 'https://pan.quark.cn/s/5e61d07a2cf5',
-            baidu: 'https://pan.baidu.com/s/1zz4IaEfU_bmqHP7tOHO6ow?pwd=xkxk',
             lanzou: 'https://wwpy.lanzoue.com/b00l2378pi',
             github: 'https://github.com/xiankuang/all-cursor-install/releases/download/cursor/reimu_main.exe',
         }
@@ -417,7 +457,6 @@ const resources = [
         cursor: './cursor/yileina_cursor.gif',
         links: {
             quark: 'https://pan.quark.cn/s/0b9aeb8ba9ed',
-            baidu: 'https://pan.baidu.com/s/1B27QOHyN2Fzc6hFvymchmg?pwd=xkxk',
             lanzou: 'https://wwpy.lanzoue.com/b00l2116qj',
             github: 'https://github.com/xiankuang/all-cursor-install/releases/download/cursor/yileina_main.exe',
         }
@@ -430,7 +469,6 @@ const resources = [
         cursor: './cursor/bocchi_cursor.gif',
         links: {
             quark: 'https://pan.quark.cn/s/7b4b1bd17cb1',
-            baidu: 'https://pan.baidu.com/s/1TGmpGpNkmu4OU2kUPMvhig?pwd=xkxk',
             lanzou: 'https://wwpy.lanzoue.com/b00l20d4he',
             github: 'https://github.com/xiankuang/all-cursor-install/releases/download/cursor/bocchi_main.exe',
         }
@@ -443,7 +481,6 @@ const resources = [
         cursor: './cursor/hoshino_cursor.gif',
         links: {
             quark: 'https://pan.quark.cn/s/b605be6adac5',
-            baidu: 'https://pan.baidu.com/s/1VM88_hZAVGLIVr6y2wmSIw?pwd=xkxk',
             lanzou: 'https://wwpy.lanzoue.com/b00l203cmh',
             github: 'https://github.com/xiankuang/all-cursor-install/releases/download/cursor/hoshino_main.exe',
         }
@@ -456,7 +493,6 @@ const resources = [
         cursor: './cursor/ralsei_cursor.gif',
         links: {
             quark: 'https://pan.quark.cn/s/fdd616816133',
-            baidu: 'https://pan.baidu.com/s/1PuVAmVSNcccaH3P_UzdgaQ?pwd=xkxk',
             lanzou: 'https://wwpy.lanzoue.com/b00l1zb6ub',
             github: 'https://github.com/xiankuang/all-cursor-install/releases/download/cursor/ralsei_relsei.exe',
         }
@@ -469,7 +505,6 @@ const resources = [
         image: './icon/初音未来光标宣传2.webp',
         links: {
             quark: 'https://pan.quark.cn/s/aa5d3badc6ac',
-            baidu: 'https://pan.baidu.com/s/1-IFShF99Dnm65_wkrQUcYA?pwd=xkxk',
             lanzou: 'https://wwpy.lanzoue.com/b00l1xwemf',
             github: 'https://github.com/xiankuang/all-cursor-install/releases/download/cursor/miku_main.exe',
         }
@@ -482,7 +517,6 @@ const resources = [
         cursor: './cursor/koishi_cursor.gif',
         links: {
             quark: 'https://pan.quark.cn/s/c952fa6b39fb',
-            baidu: 'https://pan.baidu.com/s/1ccQnlAOTsJdO1jgdQiPaMA?pwd=xkxk',
             lanzou: 'https://wwpy.lanzoue.com/b00l1y20gb',
             github: 'https://github.com/xiankuang/all-cursor-install/releases/download/cursor/koishi_main.exe',
         }
@@ -495,7 +529,6 @@ const resources = [
         image: './icon/niko光标宣传2.webp',
         links: {
             quark: 'https://pan.quark.cn/s/a4e0d941bf2d',
-            baidu: 'https://pan.baidu.com/s/14w7K0B46__oL1hnw2ck0yw?pwd=xkxk',
             lanzou: 'https://wwpy.lanzoue.com/b00l1y19mf',
             github: 'https://github.com/xiankuang/all-cursor-install/releases/download/cursor/niko_niko20.exe',
         }
@@ -508,7 +541,6 @@ const resources = [
         image: './icon/niko1.0光标宣传2.webp',
         links: {
             quark: 'https://pan.quark.cn/s/42480abfef98',
-            baidu: 'https://pan.baidu.com/s/1D14uQSotg2r7QkitBX2t2Q?pwd=xkxk',
             lanzou: 'https://wwpy.lanzoue.com/b00l25xnef',
             github: 'https://github.com/xiankuang/all-cursor-install/releases/download/cursor/niko_niko10.exe',
         }
@@ -521,7 +553,6 @@ const resources = [
         cursor: './cursor/momoi_cursor.gif',
         links: {
             quark: 'https://pan.quark.cn/s/56affc620a29',
-            baidu: 'https://pan.baidu.com/s/16l1JBn_gopaqbROpJ7eHYg?pwd=xkxk',
             lanzou: 'https://wwpy.lanzoue.com/b00l25xn1c',
             github: 'https://github.com/xiankuang/all-cursor-install/releases/download/cursor/momoi_pack.zip',
         }
@@ -534,7 +565,6 @@ const resources = [
         image: './icon/动态简单像素光标宣传.webp',
         links: {
             quark: 'https://pan.quark.cn/s/fccb7ad0e841',
-            baidu: 'https://pan.baidu.com/s/1PdahtFMN1wy36G4hzEt2NQ?pwd=xkxk',
             lanzou: 'https://wwpy.lanzoue.com/b00l1y2wsf',
             github: 'https://github.com/xiankuang/all-cursor-install/releases/download/cursor/pixelanim_main.exe',
         }
@@ -547,7 +577,6 @@ const resources = [
         image: './icon/反色动态简单像素光标.webp',
         links: {
             quark: 'https://pan.quark.cn/s/623d5e5a5728',
-            baidu: 'https://pan.baidu.com/s/1N60sFEjWX4NH1CL6fA-mWg?pwd=xkxk',
             lanzou: 'https://wwpy.lanzoue.com/b00l1ywr3a',
             github: 'https://github.com/xiankuang/all-cursor-install/releases/download/cursor/invcolor_main.exe',
         }
@@ -715,6 +744,99 @@ document.addEventListener('DOMContentLoaded', () => {
     // 每个键渲染成一个「下载」按钮，还去找 downloadicon/<键>.png 图标。
     // 所以 EXT_PACK_KEYS 在下载区里被跳过。
     // ========================================================================
+    const GITHUB_PLATFORMS = [['windows', 'Windows'], ['linux', 'Linux'], ['mac', 'macOS']];
+    const PROJECT_RELEASE_PATH = /^\/xiankuang\/all-cursor-install\/releases\/download\/([^/]+)\/([^/]+)$/;
+
+    function createDownloadLink(url, text, className) {
+        const link = document.createElement('a');
+        link.href = url;
+        link.className = className;
+        link.target = '_blank';
+        link.rel = 'noopener noreferrer';
+        link.textContent = text;
+        return link;
+    }
+
+    function githubPlatformLinks(windowsUrl) {
+        const links = { windows: windowsUrl };
+        const primary = new URL(windowsUrl);
+        if (primary.origin !== 'https://github.com') return links;
+        const release = PROJECT_RELEASE_PATH.exec(primary.pathname);
+        if (!release) return links;
+
+        const [, tag, filename] = release;
+        const assets = window.githubPlatformAssets?.[tag + '/' + decodeURIComponent(filename)];
+        if (!assets) return links;
+
+        for (const platform of ['linux', 'mac']) {
+            if (assets[platform]) {
+                links[platform] = new URL(encodeURIComponent(assets[platform]), new URL('.', primary)).href;
+            }
+        }
+        return links;
+    }
+
+    function createDownloadItem(type, rawUrl) {
+        let parsed;
+        try { parsed = new URL(rawUrl); } catch (_) { return null; }
+        if (parsed.protocol !== 'https:' && parsed.protocol !== 'http:') return null;
+        const isGithub = type === 'github';
+        const row = document.createElement(isGithub ? 'summary' : 'div');
+        row.className = 'download-item';
+
+        const icon = document.createElement('img');
+        icon.src = './downloadicon/' + encodeURIComponent(type) + '.png';
+        icon.alt = '';
+        icon.className = 'download-icon';
+        icon.loading = 'lazy';
+        icon.decoding = 'async';
+        icon.addEventListener('error', () => { icon.style.visibility = 'hidden'; });
+        const address = document.createElement('span');
+        address.className = 'download-link-text';
+        address.textContent = rawUrl;
+        row.append(icon, address);
+
+        if (!isGithub) {
+            row.append(createDownloadLink(parsed.href, '下载', 'download-btn'));
+            return row;
+        }
+
+        const disclosure = document.createElement('details');
+        disclosure.className = 'github-download';
+        row.setAttribute('aria-label', 'GitHub 下载，选择操作系统');
+        const trigger = document.createElement('span');
+        trigger.className = 'download-btn';
+        trigger.textContent = '下载';
+        row.append(trigger);
+
+        const menu = document.createElement('div');
+        menu.className = 'github-platform-list';
+        const links = githubPlatformLinks(parsed.href);
+        for (const [platform, label] of GITHUB_PLATFORMS) {
+            const url = links[platform];
+            if (url) {
+                menu.append(createDownloadLink(url, label, 'github-platform-option'));
+            } else {
+                const unavailable = document.createElement('span');
+                unavailable.className = 'github-platform-option';
+                unavailable.textContent = label;
+                unavailable.title = '暂无此系统的 GitHub 下载';
+                unavailable.setAttribute('aria-disabled', 'true');
+                unavailable.setAttribute('aria-label', label + ' 暂无下载');
+                menu.append(unavailable);
+            }
+        }
+        disclosure.append(row, menu);
+        disclosure.addEventListener('keydown', (event) => {
+            if (event.key === 'Escape' && disclosure.open) {
+                event.stopPropagation();
+                disclosure.open = false;
+                row.focus();
+            }
+        });
+        return disclosure;
+    }
+
     const EXT_PACK_KEYS = ['bili', 'kofi'];
     const EXT_PACK_ICON = { bili: './biblil.png', kofi: './ko-fi.png' };
 
@@ -909,46 +1031,13 @@ document.addEventListener('DOMContentLoaded', () => {
             // 扩展包推广区：只有这张卡写了 bili / kofi 才显示
             renderExtPack(item);
 
-            // 下载项 = links 里除了扩展包键（bili/kofi）之外的所有键。
-            // 不排除的话，kofi 会被当成一个下载源，还会去找不存在的
-            // downloadicon/kofi.png，弹窗里就多一个坏掉的「下载」按钮。
-            const downloadKeys = item.links && typeof item.links === 'object'
-                ? Object.keys(item.links).filter(k => EXT_PACK_KEYS.indexOf(k) < 0)
-                : [];
-
-            // 检查是否有下载链接
-            if (downloadKeys.length > 0) {
-                downloadArea.style.display = 'flex'; // 显示下载区域
-
-                // 遍历所有下载链接，生成下载项
-                downloadKeys.forEach((type) => {
-                    const url = item.links[type];
-                    const iconPath = `./downloadicon/${type}.png`;
-                    const displayName = '下载';
-
-                    // 创建下载项（新增链接文本）
-                    const downloadItem = document.createElement('div');
-                    downloadItem.className = 'download-item';
-                    downloadItem.innerHTML = `
-        <!-- 类型图标 -->
-        <img 
-            src="${iconPath}" 
-            alt="${type}图标" 
-            class="download-icon"
-            loading="lazy"
-            decoding="async"
-            onerror="this.style.visibility='hidden'"
-        >
-        
-        <!-- 新增：下载链接文本（过长显示省略号） -->
-        <span class="download-link-text">${url}</span>
-        
-        <!-- 下载按钮 -->
-        <a href="${url}" class="download-btn" target="_blank" rel="noopener noreferrer">${displayName}</a>
-    `;
-
-                    downloadArea.appendChild(downloadItem);
-                });
+            if (item.links && typeof item.links === 'object') {
+                for (const [type, url] of Object.entries(item.links)) {
+                    if (EXT_PACK_KEYS.includes(type)) continue;
+                    const download = createDownloadItem(type, url);
+                    if (download) downloadArea.append(download);
+                }
+                if (downloadArea.children.length) downloadArea.style.display = 'flex';
             }
 
             // 显示弹窗并禁止背景滚动
@@ -1094,24 +1183,6 @@ document.addEventListener('DOMContentLoaded', () => {
         hiddenCards.forEach((item) => {
             const card = document.createElement('div');
             const linkEntries = item.links && typeof item.links === 'object' ? Object.entries(item.links) : [];
-            const linksHtml = linkEntries.map(([type, url]) => {
-                const iconPath = `./downloadicon/${type}.png`;
-
-                return `
-                    <div class="download-item">
-                        <img
-                            src="${iconPath}"
-                            alt="${type}图标"
-                            class="download-icon"
-                            loading="lazy"
-                            decoding="async"
-                            onerror="this.style.visibility='hidden'"
-                        >
-                        <span class="download-link-text">${url}</span>
-                        <a href="${url}" class="download-btn" target="_blank" rel="noopener noreferrer">下载</a>
-                    </div>
-                `;
-            }).join('');
 
             card.className = 'hidden-card-item';
             card.innerHTML = `
@@ -1119,10 +1190,15 @@ document.addEventListener('DOMContentLoaded', () => {
                 <div class="hidden-card-content">
                     <h4 class="hidden-card-title">${item.title || '隐藏卡片'}</h4>
                     <p class="hidden-card-desc">${item.description || ''}</p>
-                    <div class="hidden-card-links">${linksHtml}</div>
+                    <div class="hidden-card-links"></div>
                 </div>
             `;
 
+            const links = card.querySelector('.hidden-card-links');
+            for (const [type, url] of linkEntries) {
+                const download = createDownloadItem(type, url);
+                if (download) links.append(download);
+            }
             hiddenCardGrid.appendChild(card);
         });
     };
