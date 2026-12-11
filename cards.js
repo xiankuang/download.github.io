@@ -12,10 +12,21 @@ const resources = [
         }
     },
     {
+        id: 'jiugui',
+        title: '酒鬼女神',
+        description: '梵·醺儿',
+        image: './icon/酒鬼女神_挂件_宣传.gif',
+        links: {
+            quark: 'https://pan.quark.cn/s/310fce075e68',
+            lanzou: 'https://wwbny.lanzoue.com/b00l3c6isf',
+            github: 'https://github.com/xiankuang/all-cursor-install/releases/download/pendant/jiugui_main.exe',
+        }
+    },
+    {
         id: 'yatuoli',
         title: '亚托莉光标',
         description: 'ATRI',
-        image: './icon/亚托莉光标_宣传.webp',
+        image: './icon/亚托莉光标_宣传.gif',
         links: {
             quark: 'https://pan.quark.cn/s/051cc877cbe9',
             lanzou: 'https://wwbny.lanzoue.com/b00l3bezwd',
@@ -28,7 +39,7 @@ const resources = [
         id: 'paimengc',
         title: '派蒙光标',
         description: '备用食品',
-        image: './icon/派蒙光标_光标_宣传.webp',
+        image: './icon/派蒙光标_光标_宣传.gif',
         links: {
             quark: 'https://pan.quark.cn/s/c1a8e58e3017',
             lanzou: 'https://wwbny.lanzoue.com/b00l3b3q1c',
@@ -41,7 +52,7 @@ const resources = [
         id: 'aitela',
         title: '埃特拉',
         description: '小猫',
-        image: './icon/aitela_宣传.webp',
+        image: './icon/aitela_宣传.gif',
         links: {
             quark: 'https://pan.quark.cn/s/da255c1b3078',
             lanzou: 'https://wwbny.lanzoue.com/b00l3ah2gb',
@@ -53,7 +64,7 @@ const resources = [
         id: 'si',
         title: '祀',
         description: '小葱',
-        image: './icon/祀_挂件_宣传.webp',
+        image: './icon/祀_挂件_宣传.gif',
         links: {
             quark: 'https://pan.quark.cn/s/bd320429f44a',
             lanzou: 'https://wwbny.lanzoue.com/b00l39v35e',
@@ -65,7 +76,7 @@ const resources = [
         id: 'dafeiyu',
         title: '大肥鱼挂件重置',
         description: '啥鱼别吃了',
-        image: './icon/大肥鱼挂件重置_挂件_宣传.webp',
+        image: './icon/大肥鱼挂件重置_挂件_宣传.gif',
         links: {
             quark: 'https://pan.quark.cn/s/11c9ff0630c7',
             lanzou: 'https://wwbny.lanzoue.com/b00l31hzih密码:6h9h',
