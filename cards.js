@@ -26,7 +26,7 @@ const resources = [
         id: 'yatuoli',
         title: '亚托莉光标',
         description: 'ATRI',
-        image: './icon/亚托莉光标_宣传.gif',
+        image: './icon/亚托莉光标_光标_宣传.gif',
         links: {
             quark: 'https://pan.quark.cn/s/051cc877cbe9',
             lanzou: 'https://wwbny.lanzoue.com/b00l3bezwd',
@@ -52,7 +52,7 @@ const resources = [
         id: 'aitela',
         title: '埃特拉',
         description: '小猫',
-        image: './icon/aitela_宣传.gif',
+        image: './icon/埃特拉_挂件_宣传.gif',
         links: {
             quark: 'https://pan.quark.cn/s/da255c1b3078',
             lanzou: 'https://wwbny.lanzoue.com/b00l3ah2gb',
